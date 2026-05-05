@@ -1,0 +1,318 @@
+{
+  "version": "0.1",
+  "project": "LightPLM",
+  "items": [
+    {
+      "id": "REQ-0001",
+      "type": "requirement",
+      "title": "軽量PLM利用基盤",
+      "status": "approved",
+      "doc": "plm/requirements/REQ-0001.md",
+      "acceptance": [
+        "ユーザーはこの Project で軽量PLMの要求・設計・実装・テスト・検証証跡を作成できる。",
+        "Codex は軽量PLM手順を AGENTS.md と Skill から参照できる。",
+        "ユーザーは軽量PLMの使い方を Project 内のドキュメントで確認できる。",
+        "ユーザーは軽量PLMツールの妥当性テスト結果を確認できる。",
+        "完了前に軽量PLMの整合性検証を実行できる。"
+      ]
+    },
+    {
+      "id": "DSN-0001",
+      "type": "design",
+      "title": "軽量PLM台帳と検証フロー",
+      "status": "approved",
+      "doc": "plm/design/DSN-0001.md"
+    },
+    {
+      "id": "IMP-0001",
+      "type": "implementation",
+      "title": "軽量PLMスターター導入",
+      "status": "implemented",
+      "doc": "plm/implementation/IMP-0001.md",
+      "files": [
+        "AGENTS.md",
+        "README.md",
+        "docs/lightweight-plm-usage.md",
+        ".agents/skills/lightweight-plm/SKILL.md",
+        ".codex/config.toml",
+        ".codex/hooks/plm_stop_gate.py",
+        "tools/plm_validate.py",
+        "tools/plm_report.py",
+        "tools/plm_acceptance_test.py",
+        "plm/plm.graph.json"
+      ]
+    },
+    {
+      "id": "TST-0001",
+      "type": "test",
+      "title": "軽量PLM整合性検証",
+      "status": "passed",
+      "doc": "plm/tests/TST-0001.md",
+      "command": "python tools/plm_validate.py",
+      "files": [
+        "tools/plm_validate.py"
+      ]
+    },
+    {
+      "id": "VER-0001",
+      "type": "verification",
+      "title": "軽量PLM導入検証証跡",
+      "status": "passed",
+      "doc": "plm/verification/VER-0001.md"
+    },
+    {
+      "id": "TST-0002",
+      "type": "test",
+      "title": "軽量PLMツール妥当性テスト",
+      "status": "passed",
+      "doc": "plm/tests/TST-0002.md",
+      "command": "python tools/plm_acceptance_test.py",
+      "files": [
+        "tools/plm_acceptance_test.py"
+      ]
+    },
+    {
+      "id": "VER-0002",
+      "type": "verification",
+      "title": "軽量PLMツール妥当性テスト証跡",
+      "status": "passed",
+      "doc": "plm/verification/VER-0002.md"
+    },
+    {
+      "id": "REQ-0003",
+      "type": "requirement",
+      "title": "Codex開発者向けLightPLM操作性改善",
+      "status": "approved",
+      "doc": "plm/requirements/REQ-0003.md",
+      "acceptance": [
+        "現在のPLM状態、診断、次の行動を1コマンドで確認できる。",
+        "新しい要求トレースセットを自然文タイトルから生成できる。",
+        "検証エラーに修正提案が含まれる。",
+        "変更ファイルがPLM台帳に記録されているか確認できる。",
+        "MarkdownとHTMLのトレーサビリティレポートを生成できる。",
+        "Stop hookの失敗理由が次の行動を示す。",
+        "妥当性テストをquick/load/profile別に実行できる。"
+      ]
+    },
+    {
+      "id": "DSN-0003",
+      "type": "design",
+      "title": "Codex開発者向けLightPLM操作性改善 の設計",
+      "status": "approved",
+      "doc": "plm/design/DSN-0003.md"
+    },
+    {
+      "id": "IMP-0003",
+      "type": "implementation",
+      "title": "Codex開発者向けLightPLM操作性改善 の実装",
+      "status": "implemented",
+      "doc": "plm/implementation/IMP-0003.md",
+      "files": [
+        "tools/plm_status.py",
+        "tools/plm_new.py",
+        "tools/plm_from_diff.py",
+        "tools/plm_validate.py",
+        "tools/plm_report.py",
+        "tools/plm_acceptance_test.py",
+        ".codex/hooks/plm_stop_gate.py",
+        "README.md",
+        "docs/lightweight-plm-usage.md",
+        "plm/plm.graph.json",
+        "plm/requirements/REQ-0003.md",
+        "plm/design/DSN-0003.md",
+        "plm/implementation/IMP-0003.md",
+        "plm/tests/TST-0003.md",
+        "plm/verification/VER-0003.md"
+      ]
+    },
+    {
+      "id": "TST-0003",
+      "type": "test",
+      "title": "Codex開発者向けLightPLM操作性改善 のテスト",
+      "status": "passed",
+      "doc": "plm/tests/TST-0003.md",
+      "command": "python tools/plm_acceptance_test.py",
+      "files": [
+        "tools/plm_status.py",
+        "tools/plm_new.py",
+        "tools/plm_from_diff.py",
+        "tools/plm_validate.py",
+        "tools/plm_report.py",
+        "tools/plm_acceptance_test.py"
+      ]
+    },
+    {
+      "id": "VER-0003",
+      "type": "verification",
+      "title": "Codex開発者向けLightPLM操作性改善 の検証証跡",
+      "status": "passed",
+      "doc": "plm/verification/VER-0003.md"
+    },
+    {
+      "id": "REQ-0004",
+      "type": "requirement",
+      "title": "LightPLM配布パッケージ整備",
+      "status": "approved",
+      "doc": "plm/requirements/REQ-0004.md",
+      "acceptance": [
+        "リポジトリ名 LightPLM として配布できるREADMEがある。",
+        "インストール手順が INSTALL.md に記載されている。",
+        "GitHub配布対象と除外対象が DISTRIBUTION.md に記載されている。",
+        "改変不可のライセンスが LICENSE に記載されている。",
+        "既存Project導入用の install_lightplm.py がある。",
+        "Starter ZIPを生成する scripts/build_starter_zip.py がある。",
+        "Codex Plugin相当の plugins/lightplm/ がある。",
+        ".gitignore でローカル記録、生成物、キャッシュを除外できる。",
+        "配布物の検証コマンドが成功する。"
+      ]
+    },
+    {
+      "id": "DSN-0004",
+      "type": "design",
+      "title": "LightPLM配布パッケージ整備 の設計",
+      "status": "approved",
+      "doc": "plm/design/DSN-0004.md"
+    },
+    {
+      "id": "IMP-0004",
+      "type": "implementation",
+      "title": "LightPLM配布パッケージ整備 の実装",
+      "status": "implemented",
+      "doc": "plm/implementation/IMP-0004.md",
+      "files": [
+        "README.md",
+        "INSTALL.md",
+        "DISTRIBUTION.md",
+        "LICENSE",
+        ".gitignore",
+        "install_lightplm.py",
+        "scripts/build_starter_zip.py",
+        ".codex/config.toml",
+        ".codex/hooks/plm_stop_gate.py",
+        "plugins/lightplm/.codex-plugin/plugin.json",
+        "plugins/lightplm/README.md",
+        "plugins/lightplm/skills/lightweight-plm/SKILL.md",
+        "plugins/lightplm/hooks/README.md",
+        "plugins/lightplm/scripts/README.md",
+        "AGENTS.md",
+        "plm/plm.graph.json",
+        "plm/requirements/REQ-0004.md",
+        "plm/design/DSN-0004.md",
+        "plm/implementation/IMP-0004.md",
+        "plm/tests/TST-0004.md",
+        "plm/verification/VER-0004.md"
+      ]
+    },
+    {
+      "id": "TST-0004",
+      "type": "test",
+      "title": "LightPLM配布パッケージ整備 のテスト",
+      "status": "passed",
+      "doc": "plm/tests/TST-0004.md",
+      "command": "python install_lightplm.py --dry-run; python scripts/build_starter_zip.py; python tools/plm_validate.py",
+      "files": [
+        "install_lightplm.py",
+        "scripts/build_starter_zip.py"
+      ]
+    },
+    {
+      "id": "VER-0004",
+      "type": "verification",
+      "title": "LightPLM配布パッケージ整備 の検証証跡",
+      "status": "passed",
+      "doc": "plm/verification/VER-0004.md"
+    }
+  ],
+  "links": [
+    {
+      "from": "DSN-0001",
+      "to": "REQ-0001",
+      "type": "satisfies"
+    },
+    {
+      "from": "IMP-0001",
+      "to": "REQ-0001",
+      "type": "implements"
+    },
+    {
+      "from": "TST-0001",
+      "to": "REQ-0001",
+      "type": "verifies"
+    },
+    {
+      "from": "VER-0001",
+      "to": "TST-0001",
+      "type": "evidence_for"
+    },
+    {
+      "from": "VER-0001",
+      "to": "REQ-0001",
+      "type": "evidences"
+    },
+    {
+      "from": "TST-0002",
+      "to": "REQ-0001",
+      "type": "verifies"
+    },
+    {
+      "from": "VER-0002",
+      "to": "TST-0002",
+      "type": "evidence_for"
+    },
+    {
+      "from": "VER-0002",
+      "to": "REQ-0001",
+      "type": "evidences"
+    },
+    {
+      "from": "DSN-0003",
+      "to": "REQ-0003",
+      "type": "satisfies"
+    },
+    {
+      "from": "IMP-0003",
+      "to": "REQ-0003",
+      "type": "implements"
+    },
+    {
+      "from": "TST-0003",
+      "to": "REQ-0003",
+      "type": "verifies"
+    },
+    {
+      "from": "VER-0003",
+      "to": "TST-0003",
+      "type": "evidence_for"
+    },
+    {
+      "from": "VER-0003",
+      "to": "REQ-0003",
+      "type": "evidences"
+    },
+    {
+      "from": "DSN-0004",
+      "to": "REQ-0004",
+      "type": "satisfies"
+    },
+    {
+      "from": "IMP-0004",
+      "to": "REQ-0004",
+      "type": "implements"
+    },
+    {
+      "from": "TST-0004",
+      "to": "REQ-0004",
+      "type": "verifies"
+    },
+    {
+      "from": "VER-0004",
+      "to": "TST-0004",
+      "type": "evidence_for"
+    },
+    {
+      "from": "VER-0004",
+      "to": "REQ-0004",
+      "type": "evidences"
+    }
+  ]
+}

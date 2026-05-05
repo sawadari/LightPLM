@@ -1,0 +1,39 @@
+LightPLM No-Derivatives License v1.0
+
+Copyright (c) 2026 LightPLM contributors.
+
+Permission is granted to use, copy, and redistribute unmodified copies of
+LightPLM, including its documentation, scripts, templates, Codex skill, and
+Codex plugin files, subject to the conditions below.
+
+1. No modified distribution
+
+You may not modify, adapt, translate, transform, create derivative works from,
+or distribute modified versions of LightPLM.
+
+2. Unmodified redistribution
+
+You may redistribute LightPLM only as an unmodified copy, including this license
+notice and all copyright notices.
+
+3. Project records
+
+This license does not restrict project-specific records that users create with
+LightPLM, such as their own requirements, design notes, implementation records,
+test records, verification evidence, reports, or generated PLM data inside their
+own projects. Those project-specific records belong to their respective users or
+organizations.
+
+4. No warranty
+
+LightPLM is provided "as is", without warranty of any kind, express or implied,
+including but not limited to warranties of merchantability, fitness for a
+particular purpose, and non-infringement. In no event shall the copyright holders
+or contributors be liable for any claim, damages, or other liability arising from
+the use of LightPLM.
+
+5. No trademark grant
+
+This license does not grant permission to use the LightPLM name, logo, or marks
+to imply endorsement of modified or third-party products.
+

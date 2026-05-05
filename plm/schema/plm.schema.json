@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lightweight PLM Graph",
+  "type": "object",
+  "required": ["version", "items", "links"],
+  "properties": {
+    "version": { "type": "string" },
+    "project": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "title", "status"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^(REQ|DSN|IMP|TST|VER|DEC|CHG)-[0-9]{4}$" },
+          "type": { "enum": ["requirement", "design", "implementation", "test", "verification", "decision", "change"] },
+          "title": { "type": "string" },
+          "status": { "type": "string" },
+          "doc": { "type": "string" },
+          "acceptance": { "type": "array", "items": { "type": "string" } },
+          "files": { "type": "array", "items": { "type": "string" } },
+          "command": { "type": "string" }
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "type"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "type": { "enum": ["satisfies", "implements", "verifies", "evidence_for", "evidences", "decides", "changes", "derives"] }
+        }
+      }
+    }
+  }
+}

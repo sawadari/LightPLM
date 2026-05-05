@@ -1,0 +1,19 @@
+# Local project memory and Codex runtime state
+.pkc/
+
+# Generated reports and release artifacts
+plm/reports/
+dist/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
